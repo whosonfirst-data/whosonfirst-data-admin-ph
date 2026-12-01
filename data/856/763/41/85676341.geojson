@@ -38,23 +38,8 @@
     "name:arg_x_preferred":[
         "Tacloban"
     ],
-    "name:aze_x_preferred":[
-        "\u015e\u0259rqi Visay"
-    ],
-    "name:ban_x_preferred":[
-        "Eastern Visayas"
-    ],
     "name:bcl_x_preferred":[
         "Tacloban"
-    ],
-    "name:bel_x_preferred":[
-        "\u0423\u0441\u0445\u043e\u0434\u043d\u0456\u044f \u0412\u0456\u0441\u0430\u0456"
-    ],
-    "name:bjn_x_preferred":[
-        "Eastern Visayas"
-    ],
-    "name:bto_x_preferred":[
-        "Eastern Visayas"
     ],
     "name:bul_x_preferred":[
         "\u0422\u0430\u043a\u043b\u043e\u0431\u0430\u043d"
@@ -62,17 +47,11 @@
     "name:cat_x_preferred":[
         "Tacloban"
     ],
-    "name:cat_x_variant":[
-        "Visayas Orientals"
-    ],
     "name:cbk_zam_x_preferred":[
         "Tacloban"
     ],
     "name:ceb_x_preferred":[
         "Tacloban"
-    ],
-    "name:ceb_x_variant":[
-        "Sidlakang Kabisay-an"
     ],
     "name:ces_x_preferred":[
         "Tacloban"
@@ -80,41 +59,23 @@
     "name:chv_x_preferred":[
         "\u0422\u0430\u043a\u043b\u043e\u043f\u0430\u043d"
     ],
-    "name:cps_x_preferred":[
-        "Eastern Visayas"
-    ],
-    "name:cym_x_preferred":[
-        "Gorllewin Visayas"
-    ],
     "name:deu_x_preferred":[
         "Tacloban City"
-    ],
-    "name:deu_x_variant":[
-        "Eastern Visayas"
     ],
     "name:ell_x_preferred":[
         "\u03a4\u03b1\u03ba\u03bb\u03bf\u03bc\u03c0\u03ac\u03bd"
     ],
     "name:eng_x_preferred":[
-        "Eastern Visayas"
-    ],
-    "name:eng_x_variant":[
-        "Region VIII"
+        "Tacloban"
     ],
     "name:epo_x_preferred":[
         "Tacloban"
-    ],
-    "name:epo_x_variant":[
-        "Orientaj Bisajoj"
     ],
     "name:est_x_preferred":[
         "Tacloban"
     ],
     "name:eus_x_preferred":[
         "Tacloban"
-    ],
-    "name:eus_x_variant":[
-        "Ekialdeko Bisayak"
     ],
     "name:fao_x_preferred":[
         "Tacloban"
@@ -125,23 +86,14 @@
     "name:fin_x_preferred":[
         "Tacloban"
     ],
-    "name:fin_x_variant":[
-        "It\u00e4-Visayas"
-    ],
     "name:fra_x_preferred":[
         "Tacloban"
-    ],
-    "name:fra_x_variant":[
-        "Visayas orientales"
     ],
     "name:gla_x_preferred":[
         "Tacloban"
     ],
     "name:glg_x_preferred":[
         "Tacloban"
-    ],
-    "name:gor_x_preferred":[
-        "Eastern Visayas"
     ],
     "name:guj_x_preferred":[
         "\u0a9f\u0ac7\u0a95\u0acd\u0ab2\u0acb\u0aac\u0ac7\u0aa8"
@@ -152,26 +104,11 @@
     "name:heb_x_preferred":[
         "\u05d8\u05e7\u05dc\u05d5\u05d1\u05df"
     ],
-    "name:heb_x_variant":[
-        "\u05de\u05d6\u05e8\u05d7 \u05d5\u05d9\u05e1\u05d0\u05d9\u05d0\u05e1"
-    ],
-    "name:hil_x_preferred":[
-        "Eastern Visayas"
-    ],
-    "name:hin_x_preferred":[
-        "\u092a\u0942\u0930\u094d\u0935\u0940 \u0935\u093f\u0938\u093e\u092f\u093e"
-    ],
     "name:hrv_x_preferred":[
         "Tacloban"
     ],
-    "name:hrv_x_variant":[
-        "Isto\u010dni Visayas"
-    ],
     "name:hun_x_preferred":[
         "Tacloban"
-    ],
-    "name:hye_x_preferred":[
-        "\u0531\u0580\u0587\u0565\u056c\u0575\u0561\u0576 \u057e\u056b\u057d\u0561\u0575\u0561\u0576\u0565\u0580"
     ],
     "name:ido_x_preferred":[
         "Tacloban"
@@ -188,38 +125,17 @@
     "name:ita_x_preferred":[
         "Tacloban"
     ],
-    "name:ita_x_variant":[
-        "Visayas Orientale"
-    ],
     "name:jav_x_preferred":[
         "Tacloban"
-    ],
-    "name:jav_x_variant":[
-        "Eastern Visayas"
     ],
     "name:jpn_x_preferred":[
         "\u30bf\u30af\u30ed\u30d0\u30f3"
     ],
-    "name:jpn_x_variant":[
-        "\u6771\u30f4\u30a3\u30b5\u30e4\u5730\u65b9"
-    ],
-    "name:kat_x_preferred":[
-        "\u10d0\u10e6\u10db\u10dd\u10e1\u10d0\u10d5\u10da\u10d4\u10d7\u10d8 \u10d5\u10d8\u10e1\u10d0\u10d8\u10d0\u10e1\u10d8"
-    ],
     "name:kor_x_preferred":[
         "\ud0c0\ud074\ub85c\ubc18"
     ],
-    "name:kor_x_variant":[
-        "\ub3d9\ube44\uc0ac\uc57c\uc2a4 \uc9c0\ubc29"
-    ],
-    "name:krj_x_preferred":[
-        "Eastern Visayas"
-    ],
     "name:lat_x_preferred":[
         "Urbs Taclobana"
-    ],
-    "name:lat_x_variant":[
-        "Visayas Orientalis"
     ],
     "name:lav_x_preferred":[
         "Taklobana"
@@ -227,47 +143,20 @@
     "name:lit_x_preferred":[
         "Taklobanas"
     ],
-    "name:lit_x_variant":[
-        "Ryt\u0173 Visajai"
-    ],
     "name:lmo_x_preferred":[
         "Tacloban"
-    ],
-    "name:mal_x_preferred":[
-        "\u0d15\u0d3f\u0d34\u0d15\u0d4d\u0d15\u0d7b \u0d35\u0d3f\u0d38\u0d3e\u0d2f\u0d38\u0d4d"
-    ],
-    "name:min_x_preferred":[
-        "Eastern Visayas"
     ],
     "name:mkd_x_preferred":[
         "\u0422\u0430\u043a\u043b\u043e\u0431\u0430\u043d"
     ],
-    "name:mkd_x_variant":[
-        "\u0418\u0441\u0442\u043e\u0447\u043d\u0438 \u0412\u0438\u0441\u0430\u0438"
-    ],
     "name:msa_x_preferred":[
         "Bandaraya Tacloban"
-    ],
-    "name:msa_x_variant":[
-        "Bisayak Timur"
-    ],
-    "name:mya_x_preferred":[
-        "\u1021\u101b\u103e\u1031\u1037\u101d\u102d\u1005\u102c\u101b"
-    ],
-    "name:nan_x_preferred":[
-        "Silangang Visayas"
     ],
     "name:nds_x_preferred":[
         "Tacloban City"
     ],
     "name:nld_x_preferred":[
         "Tacloban"
-    ],
-    "name:nld_x_variant":[
-        "Eastern Visayas"
-    ],
-    "name:nob_x_preferred":[
-        "Eastern Visayas"
     ],
     "name:nor_x_preferred":[
         "Tacloban"
@@ -281,14 +170,8 @@
     "name:pag_x_preferred":[
         "Tacloban"
     ],
-    "name:pag_x_variant":[
-        "Eastern Visayas"
-    ],
     "name:pam_x_preferred":[
         "Tacloban Lakanbalen"
-    ],
-    "name:pam_x_variant":[
-        "Aslagan Visayas"
     ],
     "name:pms_x_preferred":[
         "Tacloban"
@@ -296,14 +179,8 @@
     "name:pol_x_preferred":[
         "Tacloban"
     ],
-    "name:pol_x_variant":[
-        "Eastern Visayas"
-    ],
     "name:por_x_preferred":[
         "Tacloban"
-    ],
-    "name:por_x_variant":[
-        "Visayas Orientais"
     ],
     "name:ron_x_preferred":[
         "Tacloban"
@@ -311,17 +188,11 @@
     "name:rus_x_preferred":[
         "\u0422\u0430\u043a\u043b\u043e\u0431\u0430\u043d"
     ],
-    "name:rus_x_variant":[
-        "\u0412\u043e\u0441\u0442\u043e\u0447\u043d\u044b\u0435 \u0412\u0438\u0441\u0430\u0439\u0438"
-    ],
     "name:sco_x_preferred":[
         "Tacloban"
     ],
     "name:spa_x_preferred":[
         "Tacloban"
-    ],
-    "name:spa_x_variant":[
-        "Bisayas Orientales"
     ],
     "name:sqi_x_preferred":[
         "Tacloban"
@@ -332,35 +203,14 @@
     "name:sun_x_preferred":[
         "Dayeuh Tacloban"
     ],
-    "name:sun_x_variant":[
-        "Eastern Visayas"
-    ],
     "name:swe_x_preferred":[
         "Tacloban City"
-    ],
-    "name:swe_x_variant":[
-        "\u00d6stra Visayas"
-    ],
-    "name:tam_x_preferred":[
-        "\u0b95\u0bbf\u0bb4\u0b95\u0bcd\u0b95\u0bc1 \u0bb5\u0bbf\u0b9a\u0baf\u0bbe\u0b9a\u0bc1"
-    ],
-    "name:tat_x_preferred":[
-        "\u041a\u04e9\u043d\u0447\u044b\u0433\u044b\u0448 \u0412\u0438\u0441\u0430\u0439\u043b\u0430\u0440"
-    ],
-    "name:tet_x_preferred":[
-        "Eastern Visayas"
     ],
     "name:tgl_x_preferred":[
         "Tacloban"
     ],
-    "name:tgl_x_variant":[
-        "Silangang Kabisayaan"
-    ],
     "name:tha_x_preferred":[
         "\u0e15\u0e31\u0e01\u0e42\u0e25\u0e1a\u0e31\u0e19"
-    ],
-    "name:tha_x_variant":[
-        "\u0e40\u0e02\u0e15\u0e0b\u0e35\u0e25\u0e32\u0e07\u0e31\u0e07\u0e04\u0e32\u0e1a\u0e35\u0e0b\u0e32\u0e22\u0e32\u0e2d\u0e31\u0e19"
     ],
     "name:tuk_x_preferred":[
         "Tacloban"
@@ -368,29 +218,14 @@
     "name:tur_x_preferred":[
         "Tacloban"
     ],
-    "name:tur_x_variant":[
-        "Do\u011fu Visayas"
-    ],
     "name:ukr_x_preferred":[
         "\u0422\u0430\u043a\u043b\u043e\u0431\u0430\u043d"
-    ],
-    "name:ukr_x_variant":[
-        "\u0421\u0445\u0456\u0434\u043d\u0456 \u0412\u0456\u0441\u0430\u0457"
     ],
     "name:urd_x_preferred":[
         "\u062a\u0627\u06a9\u0644\u0648\u0628\u0627\u0646"
     ],
-    "name:urd_x_variant":[
-        "\u0645\u0634\u0631\u0642\u06cc \u0648\u06cc\u0633\u0627\u06cc\u0627"
-    ],
-    "name:vec_x_preferred":[
-        "Bisaje Orientali"
-    ],
     "name:vie_x_preferred":[
         "Tacloban"
-    ],
-    "name:vie_x_variant":[
-        "\u0110\u00f4ng Visayas"
     ],
     "name:vol_x_preferred":[
         "Tacloban"
@@ -404,9 +239,6 @@
     "name:yid_x_preferred":[
         "\u05d8\u05d0\u05e7\u05dc\u05d0\u05d1\u05d0\u05df"
     ],
-    "name:yue_x_preferred":[
-        "\u6771\u7dad\u85a9\u4e9e\u65af"
-    ],
     "name:zho_cn_x_preferred":[
         "\u5854\u514b\u6d1b\u73ed"
     ],
@@ -415,9 +247,6 @@
     ],
     "name:zho_x_preferred":[
         "\u72ec\u9c81\u4e07\u5e02"
-    ],
-    "name:zho_x_variant":[
-        "\u6771\u7c73\u6c99\u9122"
     ],
     "qs:a0":"Philippines",
     "qs:a0_lc":"PH",
@@ -444,9 +273,10 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":1684712,
         "gp:id":-23424723,
         "iso:code_historic":"PH-08",
-        "wd:id":"Q13675"
+        "wd:id":"Q40626"
     },
     "wof:concordances:hasc:id":"",
     "wof:concordances_official":"iso:code_historic",
@@ -478,7 +308,7 @@
         "mdh",
         "tsg"
     ],
-    "wof:lastmodified":1695885132,
+    "wof:lastmodified":1796118347,
     "wof:name":"Tacloban",
     "wof:parent_id":85632509,
     "wof:placetype":"region",

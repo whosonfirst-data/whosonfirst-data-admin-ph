@@ -66,10 +66,9 @@
         "Naga"
     ],
     "name:eng_x_preferred":[
-        "Bicol Region"
+        "Naga"
     ],
     "name:eng_x_variant":[
-        "Region V",
         "Camarines Sur",
         "Naga"
     ],
@@ -380,7 +379,7 @@
         "hasc:id":"PH.CS",
         "iso:code":"PH-CAS",
         "iso:id":"PH-CAS",
-        "wd:id":"Q239237"
+        "wd:id":"Q2207"
     },
     "wof:concordances:hasc:id":"",
     "wof:concordances_official":"iso:code",
@@ -412,7 +411,7 @@
         "mdh",
         "tsg"
     ],
-    "wof:lastmodified":1695884876,
+    "wof:lastmodified":1796118347,
     "wof:name":"Naga",
     "wof:parent_id":85632509,
     "wof:placetype":"region",

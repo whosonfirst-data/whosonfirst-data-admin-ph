@@ -26,179 +26,17 @@
     "mz:is_current":1,
     "mz:max_zoom":11.0,
     "mz:min_zoom":8.0,
-    "name:ara_x_preferred":[
-        "\u0645\u064a\u0646\u062f\u0627\u0646\u0627\u0648 \u0627\u0644\u0634\u0645\u0627\u0644\u064a\u0629"
-    ],
-    "name:ban_x_preferred":[
-        "Northern Mindanao"
-    ],
-    "name:bcl_x_preferred":[
-        "Rehiyon Norteng Mindanao"
-    ],
-    "name:bjn_x_preferred":[
-        "Northern Mindanao"
-    ],
-    "name:bos_x_preferred":[
-        "Sjeverni Mindanao"
-    ],
-    "name:bto_x_preferred":[
-        "Northern Mindanao"
-    ],
-    "name:cat_x_preferred":[
-        "Mindanao Septentrional"
-    ],
-    "name:ceb_x_preferred":[
-        "Amihanang Mindanao"
-    ],
-    "name:cps_x_preferred":[
-        "Northern Mindanao"
-    ],
-    "name:deu_x_preferred":[
-        "Northern Mindanao"
-    ],
     "name:eng_x_preferred":[
-        "Northern Mindanao"
-    ],
-    "name:eng_x_variant":[
-        "Region X"
-    ],
-    "name:epo_x_preferred":[
-        "Norda Mindanao"
-    ],
-    "name:eus_x_preferred":[
-        "Iparraldeko Mindanao"
-    ],
-    "name:fin_x_preferred":[
-        "Pohjois-Mindanaon alue"
-    ],
-    "name:fra_x_preferred":[
-        "Mindanao du Nord"
-    ],
-    "name:gor_x_preferred":[
-        "Northern Mindanao"
-    ],
-    "name:hil_x_preferred":[
-        "Northern Mindanao"
-    ],
-    "name:hin_x_preferred":[
-        "\u0909\u0924\u094d\u0924\u0930\u0940 \u092e\u093f\u0928\u094d\u0926\u0928\u093e\u0913"
-    ],
-    "name:hrv_x_preferred":[
-        "Sjeverni Mindanao"
-    ],
-    "name:ilo_x_preferred":[
-        "Amianan a Mindanao"
-    ],
-    "name:ind_x_preferred":[
-        "Mindanao Utara"
-    ],
-    "name:ita_x_preferred":[
-        "Mindanao Settentrionale"
-    ],
-    "name:jav_x_preferred":[
-        "Northern Mindanao"
-    ],
-    "name:jpn_x_preferred":[
-        "\u5317\u30df\u30f3\u30c0\u30ca\u30aa\u5730\u65b9"
-    ],
-    "name:kor_x_preferred":[
-        "\ubd81\ubbfc\ub2e4\ub098\uc624 \uc9c0\ubc29"
-    ],
-    "name:krj_x_preferred":[
-        "Northern Mindanao"
-    ],
-    "name:lat_x_preferred":[
-        "Mindanao Septemtrionalis"
-    ],
-    "name:lit_x_preferred":[
-        "\u0160iaurinis Mindanao"
-    ],
-    "name:min_x_preferred":[
-        "Northern Mindanao"
-    ],
-    "name:mkd_x_preferred":[
-        "\u0421\u0435\u0432\u0435\u0440\u0435\u043d \u041c\u0438\u043d\u0434\u0430\u043d\u0430\u043e"
-    ],
-    "name:msa_x_preferred":[
-        "Mindanao Utara"
-    ],
-    "name:mya_x_preferred":[
-        "\u1019\u103c\u1031\u102c\u1000\u103a\u1019\u1004\u103a\u1038\u1012\u1014\u1031\u102c\u1004\u103a"
-    ],
-    "name:nan_x_preferred":[
-        "Hilagang Mindanao"
-    ],
-    "name:nld_x_preferred":[
-        "Northern Mindanao"
-    ],
-    "name:nob_x_preferred":[
-        "Northern Mindanao"
-    ],
-    "name:oci_x_preferred":[
-        "Mindanao del n\u00f2rd"
-    ],
-    "name:pag_x_preferred":[
-        "Northern Mindanao"
-    ],
-    "name:pam_x_preferred":[
-        "Northern Mindanao"
-    ],
-    "name:pol_x_preferred":[
-        "Mindanao P\u00f3\u0142nocne"
-    ],
-    "name:por_x_preferred":[
-        "Mindanao Setentrional"
-    ],
-    "name:rus_x_preferred":[
-        "\u0421\u0435\u0432\u0435\u0440\u043d\u044b\u0439 \u041c\u0438\u043d\u0434\u0430\u043d\u0430\u043e"
-    ],
-    "name:spa_x_preferred":[
-        "Mindanao del Norte"
-    ],
-    "name:sun_x_preferred":[
-        "Northern Mindanao"
-    ],
-    "name:swe_x_preferred":[
-        "Norra Mindanao"
-    ],
-    "name:tam_x_preferred":[
-        "\u0bb5\u0b9f\u0b95\u0bcd\u0b95\u0bc1 \u0bae\u0bbf\u0ba9\u0bcd\u0b9f\u0ba9\u0bb5\u0bc1"
-    ],
-    "name:tet_x_preferred":[
-        "Northern Mindanao"
-    ],
-    "name:tgl_x_preferred":[
-        "Hilagang Mindanao"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e40\u0e02\u0e15\u0e2e\u0e35\u0e25\u0e32\u0e01\u0e31\u0e07\u0e21\u0e34\u0e19\u0e14\u0e32\u0e40\u0e19\u0e32"
-    ],
-    "name:ukr_x_preferred":[
-        "\u041f\u0456\u0432\u043d\u0456\u0447\u043d\u0435 \u041c\u0456\u043d\u0434\u0430\u043d\u0430\u043e"
-    ],
-    "name:urd_x_preferred":[
-        "\u0634\u0645\u0627\u0644\u06cc \u0645\u06cc\u0646\u062f\u0627\u0646\u0627\u0624"
+        "Iligan"
     ],
     "name:vie_x_preferred":[
         "Iligan"
-    ],
-    "name:vie_x_variant":[
-        "B\u1eafc Mindanao"
-    ],
-    "name:war_x_preferred":[
-        "Amihanan nga Mindanao"
-    ],
-    "name:yue_x_preferred":[
-        "\u5317\u68c9\u862d\u8001"
     ],
     "name:zho_cn_x_preferred":[
         "\u4f0a\u5229\u7518"
     ],
     "name:zho_tw_x_preferred":[
         "\u4f0a\u5229\u7518"
-    ],
-    "name:zho_x_preferred":[
-        "\u5317\u68c9\u5170\u8001"
     ],
     "qs:a0":"Philippines",
     "qs:a0_lc":"PH",
@@ -225,9 +63,10 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":1711084,
         "gp:id":-23424730,
         "iso:code_historic":"PH-10",
-        "wd:id":"Q13690"
+        "wd:id":"Q285488"
     },
     "wof:concordances:hasc:id":"",
     "wof:concordances_official":"iso:code_historic",
@@ -259,7 +98,7 @@
         "mdh",
         "tsg"
     ],
-    "wof:lastmodified":1695884876,
+    "wof:lastmodified":1796118347,
     "wof:name":"Iligan",
     "wof:parent_id":85632509,
     "wof:placetype":"region",

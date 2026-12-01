@@ -99,10 +99,7 @@
         "\u039c\u03c0\u03b1\u03b3\u03ba\u03bf\u03cd\u03b9\u03bf"
     ],
     "name:eng_x_preferred":[
-        "Cordillera Administrative Region"
-    ],
-    "name:eng_x_unknown":[
-        "CAR"
+        "Baguio"
     ],
     "name:eng_x_variant":[
         "Baguio"
@@ -502,7 +499,7 @@
         "mdh",
         "tsg"
     ],
-    "wof:lastmodified":1695884875,
+    "wof:lastmodified":1796118347,
     "wof:name":"Benguet",
     "wof:parent_id":85632509,
     "wof:placetype":"region",

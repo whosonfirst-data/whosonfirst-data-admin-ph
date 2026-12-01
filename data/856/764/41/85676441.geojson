@@ -63,10 +63,9 @@
         "Lucena"
     ],
     "name:eng_x_preferred":[
-        "Calabarzon"
+        "Lucena"
     ],
     "name:eng_x_variant":[
-        "Region IV-A",
         "Quezon",
         "Lucena"
     ],
@@ -369,12 +368,12 @@
     "wof:breaches":[],
     "wof:concordances":{
         "fips:code":"RPH2",
-        "gn:id":-99,
+        "gn:id":1705357,
         "gp:id":-23424717,
         "hasc:id":"PH.QZ",
         "iso:code":"PH-QUE",
         "iso:id":"PH-QUE",
-        "wd:id":"Q294873"
+        "wd:id":"Q104125"
     },
     "wof:concordances:hasc:id":"",
     "wof:concordances_official":"iso:code",
@@ -406,7 +405,7 @@
         "mdh",
         "tsg"
     ],
-    "wof:lastmodified":1695884876,
+    "wof:lastmodified":1796118347,
     "wof:name":"Lucena",
     "wof:parent_id":85632509,
     "wof:placetype":"region",
