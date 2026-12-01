@@ -26,20 +26,8 @@
     "mz:is_current":1,
     "mz:max_zoom":11.0,
     "mz:min_zoom":8.0,
-    "name:ban_x_preferred":[
-        "Central Luzon"
-    ],
     "name:bcl_x_preferred":[
         "Olongapo"
-    ],
-    "name:bjn_x_preferred":[
-        "Central Luzon"
-    ],
-    "name:bto_x_preferred":[
-        "Central Luzon"
-    ],
-    "name:cat_x_preferred":[
-        "Luzon Central"
     ],
     "name:cbk_zam_x_preferred":[
         "Olongapo"
@@ -47,62 +35,17 @@
     "name:ceb_x_preferred":[
         "Olongapo"
     ],
-    "name:ceb_x_variant":[
-        "Tunga-tungang Luzon"
-    ],
-    "name:cps_x_preferred":[
-        "Central Luzon"
-    ],
     "name:deu_x_preferred":[
         "Olongapo City"
     ],
-    "name:deu_x_variant":[
-        "Central Luzon"
-    ],
     "name:eng_x_preferred":[
-        "Central Luzon"
-    ],
-    "name:eng_x_variant":[
-        "Region III"
-    ],
-    "name:epo_x_preferred":[
-        "Centra Luzono"
-    ],
-    "name:eus_x_preferred":[
-        "Erdialdeko Luzon"
-    ],
-    "name:fas_x_preferred":[
-        "\u0633\u0646\u062a\u0631\u0627\u0644 \u0644\u0648\u0632\u0648\u0646"
-    ],
-    "name:fin_x_preferred":[
-        "Keski-Luzon"
+        "Olongapo"
     ],
     "name:fra_x_preferred":[
         "Olongapo"
     ],
-    "name:fra_x_variant":[
-        "Lu\u00e7on centrale"
-    ],
-    "name:gor_x_preferred":[
-        "Central Luzon"
-    ],
-    "name:heb_x_preferred":[
-        "\u05de\u05e8\u05db\u05d6 \u05dc\u05d5\u05d6\u05d5\u05df"
-    ],
-    "name:hil_x_preferred":[
-        "Central Luzon"
-    ],
-    "name:hin_x_preferred":[
-        "\u092e\u0927\u094d\u092f \u0932\u0942\u091c\u093c\u094b\u0928"
-    ],
     "name:hrv_x_preferred":[
         "Olongapo"
-    ],
-    "name:hrv_x_variant":[
-        "Sredi\u0161nji Luzon"
-    ],
-    "name:hye_x_preferred":[
-        "\u053f\u0565\u0576\u057f\u0580\u0578\u0576\u0561\u056f\u0561\u0576 \u053c\u0578\u0582\u057d\u0578\u0576"
     ],
     "name:ilo_x_preferred":[
         "Olongapo"
@@ -110,44 +53,14 @@
     "name:ind_x_preferred":[
         "Kota Olongapo"
     ],
-    "name:ind_x_variant":[
-        "Luzon Tengah"
-    ],
     "name:ita_x_preferred":[
         "Olongapo"
-    ],
-    "name:ita_x_variant":[
-        "Luzon Centrale"
-    ],
-    "name:jav_x_preferred":[
-        "Central Luzon"
-    ],
-    "name:jpn_x_preferred":[
-        "\u4e2d\u90e8\u30eb\u30bd\u30f3\u5730\u65b9"
-    ],
-    "name:kat_x_preferred":[
-        "\u10ea\u10d4\u10dc\u10e2\u10e0\u10d0\u10da\u10e3\u10e0\u10d8 \u10da\u10e3\u10e1\u10dd\u10dc\u10d8"
     ],
     "name:kor_x_preferred":[
         "\uc62c\ub871\uac00\ud3ec"
     ],
-    "name:kor_x_variant":[
-        "\uc911\uc559\ub8e8\uc190 \uc9c0\ubc29"
-    ],
-    "name:krj_x_preferred":[
-        "Kalusunan Nat\u00ebng\u00b7an"
-    ],
     "name:lat_x_preferred":[
         "Olongapo"
-    ],
-    "name:lat_x_variant":[
-        "Luconia Media"
-    ],
-    "name:lit_x_preferred":[
-        "Centrinis Lusonas"
-    ],
-    "name:min_x_preferred":[
-        "Central Luzon"
     ],
     "name:mkd_x_preferred":[
         "\u0426\u0435\u043d\u0442\u0440\u0430\u043b\u0435\u043d \u041b\u0443\u0437\u043e\u043d"
@@ -155,26 +68,8 @@
     "name:msa_x_preferred":[
         "Bandaraya Olongapo"
     ],
-    "name:msa_x_variant":[
-        "Luzon Tengah"
-    ],
-    "name:mya_x_preferred":[
-        "\u1021\u101c\u101a\u103a\u101c\u1030\u1007\u103d\u1014\u103a"
-    ],
-    "name:nan_x_preferred":[
-        "Gitnang Luzon"
-    ],
     "name:nld_x_preferred":[
         "Olongapo"
-    ],
-    "name:nld_x_variant":[
-        "Central Luzon"
-    ],
-    "name:nob_x_preferred":[
-        "Central Luzon"
-    ],
-    "name:oci_x_preferred":[
-        "Luzon centra"
     ],
     "name:pag_x_preferred":[
         "Olongapo"
@@ -182,83 +77,32 @@
     "name:pam_x_preferred":[
         "Olongapo Lakanbalen"
     ],
-    "name:pam_x_variant":[
-        "Kalibudtarang Luzon"
-    ],
     "name:pol_x_preferred":[
         "Olongapo"
-    ],
-    "name:pol_x_variant":[
-        "Luzon \u015arodkowy"
-    ],
-    "name:por_x_preferred":[
-        "Luzon Central"
-    ],
-    "name:rus_x_preferred":[
-        "\u0426\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u044b\u0439 \u041b\u0443\u0441\u043e\u043d"
     ],
     "name:spa_x_preferred":[
         "Ol\u00f3ngapo"
     ],
-    "name:spa_x_variant":[
-        "Luz\u00f3n Central"
-    ],
-    "name:sun_x_preferred":[
-        "Central Luzon"
-    ],
     "name:swe_x_preferred":[
         "Olongapo City"
-    ],
-    "name:swe_x_variant":[
-        "Centrala Luzon"
     ],
     "name:szl_x_preferred":[
         "Olongapo"
     ],
-    "name:tam_x_preferred":[
-        "\u0bae\u0ba4\u0bcd\u0ba4\u0bbf\u0baf \u0bb2\u0bc2\u0b9a\u0bcb\u0ba9\u0bcd"
-    ],
-    "name:tet_x_preferred":[
-        "Central Luzon"
-    ],
     "name:tgl_x_preferred":[
         "Olongapo"
-    ],
-    "name:tgl_x_variant":[
-        "Gitnang Luzon"
-    ],
-    "name:tha_x_preferred":[
-        "\u0e40\u0e02\u0e15\u0e01\u0e34\u0e15\u0e19\u0e32\u0e07\u0e25\u0e39\u0e42\u0e0b\u0e19"
     ],
     "name:tur_x_preferred":[
         "Olongapo"
     ],
-    "name:tur_x_variant":[
-        "Merkez Luzon"
-    ],
-    "name:ukr_x_preferred":[
-        "\u0426\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u0438\u0439 \u041b\u0443\u0441\u043e\u043d"
-    ],
     "name:urd_x_preferred":[
         "\u0627\u0648\u0644\u0648\u0646\u06af\u0627\u067e\u0648"
-    ],
-    "name:urd_x_variant":[
-        "\u0648\u0633\u0637\u06cc \u0644\u0648\u0632\u0648\u0646"
-    ],
-    "name:vec_x_preferred":[
-        "Luson Sentral"
     ],
     "name:vie_x_preferred":[
         "Olongapo"
     ],
-    "name:vie_x_variant":[
-        "Trung Luzon"
-    ],
     "name:war_x_preferred":[
         "Olongapo"
-    ],
-    "name:yue_x_preferred":[
-        "\u4e2d\u5442\u5b8b"
     ],
     "name:zho_cn_x_preferred":[
         "\u5965\u9686\u963f\u6ce2"
@@ -268,9 +112,6 @@
     ],
     "name:zho_x_preferred":[
         "\u5965\u9686\u963f\u6ce2"
-    ],
-    "name:zho_x_variant":[
-        "\u4e2d\u592e\u5415\u5b8b"
     ],
     "qs:a0":"Philippines",
     "qs:a0_lc":"PH",
@@ -297,9 +138,10 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":1697175,
         "gp:id":-23424722,
         "iso:code_historic":"PH-03",
-        "wd:id":"Q13617"
+        "wd:id":"Q56759"
     },
     "wof:concordances:hasc:id":"",
     "wof:concordances_official":"iso:code_historic",
@@ -331,7 +173,7 @@
         "mdh",
         "tsg"
     ],
-    "wof:lastmodified":1695885132,
+    "wof:lastmodified":1796118347,
     "wof:name":"Olongapo",
     "wof:parent_id":85632509,
     "wof:placetype":"region",

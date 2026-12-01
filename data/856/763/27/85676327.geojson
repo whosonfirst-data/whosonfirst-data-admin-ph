@@ -90,10 +90,9 @@
         "\u039c\u03c0\u03bf\u03c5\u03c4\u03bf\u03c5\u03ac\u03bd"
     ],
     "name:eng_x_preferred":[
-        "Caraga"
+        "Butuan"
     ],
     "name:eng_x_variant":[
-        "Region XIII",
         "Agusan del Norte",
         "Butuan"
     ],
@@ -472,7 +471,7 @@
         "mdh",
         "tsg"
     ],
-    "wof:lastmodified":1695884875,
+    "wof:lastmodified":1796118347,
     "wof:name":"Butuan",
     "wof:parent_id":85632509,
     "wof:placetype":"region",

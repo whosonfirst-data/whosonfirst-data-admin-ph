@@ -27,221 +27,31 @@
     "mz:is_current":1,
     "mz:max_zoom":11.0,
     "mz:min_zoom":8.0,
-    "name:ace_x_preferred":[
-        "Propinsi Cotabato Seulatan"
-    ],
-    "name:ara_x_preferred":[
-        "\u062c\u0646\u0648\u0628 \u0643\u0648\u062a\u0627\u0628\u0627\u062a\u0648"
-    ],
-    "name:ast_x_preferred":[
-        "South Cotabato"
-    ],
-    "name:azb_x_preferred":[
-        "\u06af\u0648\u0646\u0626\u06cc \u06a9\u0648\u062a\u0627\u0628\u0627\u062a\u0648"
-    ],
-    "name:ban_x_preferred":[
-        "South Cotabato"
-    ],
-    "name:bcl_x_preferred":[
-        "South Cotabato"
-    ],
     "name:ben_x_preferred":[
         "\u09a6\u0995\u09cd\u09b7\u09bf\u09a3 \u0995\u09cb\u099f\u09be\u09ac\u09be\u099f\u09cb"
     ],
-    "name:ben_x_variant":[
-        "\u09a6\u0995\u09cd\u09b7\u09bf\u09a3 \u0995\u09cb\u09a4\u09be\u09ac\u09be\u09a4\u09cb"
-    ],
-    "name:bjn_x_preferred":[
-        "South Cotabato"
-    ],
-    "name:bto_x_preferred":[
-        "South Cotabato"
-    ],
-    "name:ceb_x_preferred":[
-        "Habagatang Cotabato"
-    ],
-    "name:cps_x_preferred":[
-        "South Cotabato"
-    ],
-    "name:dan_x_preferred":[
-        "South Cotabato"
-    ],
-    "name:deu_x_preferred":[
-        "South Cotabato"
-    ],
-    "name:ell_x_preferred":[
-        "\u039d\u03cc\u03c4\u03b9\u03bf \u039a\u03bf\u03c4\u03b1\u03bc\u03c0\u03ac\u03c4\u03bf"
-    ],
     "name:eng_x_preferred":[
-        "South Cotabato"
+        "General Santos"
     ],
     "name:eng_x_variant":[
         "S Cotabato",
         "S Cotabato Province",
         "South Cotabato Province"
     ],
-    "name:fas_x_preferred":[
-        "\u06a9\u0648\u062a\u0627\u0628\u0627\u062a\u0648 \u062c\u0646\u0648\u0628\u06cc"
-    ],
-    "name:fin_x_preferred":[
-        "South Cotabato"
-    ],
-    "name:fra_x_preferred":[
-        "Cotabato du Sud"
-    ],
-    "name:gor_x_preferred":[
-        "South Cotabato"
-    ],
-    "name:guj_x_preferred":[
-        "\u0ab8\u0abe\u0a89\u0aa5 \u0a95\u0acb\u0a9f\u0abe\u0aac\u0ac7\u0a9f\u0acb"
-    ],
-    "name:hil_x_preferred":[
-        "South Cotabato"
-    ],
-    "name:hin_x_preferred":[
-        "\u0926\u0915\u094d\u0937\u093f\u0923 \u0915\u094b\u0924\u093e\u092c\u093e\u0924\u094b \u092a\u094d\u0930\u093e\u0928\u094d\u0924"
-    ],
-    "name:ilo_x_preferred":[
-        "Abagatan a Cotabato"
-    ],
-    "name:ind_x_preferred":[
-        "Cotabato Selatan"
-    ],
-    "name:ita_x_preferred":[
-        "Provincia di South Cotabato"
-    ],
-    "name:jav_x_preferred":[
-        "South Cotabato"
-    ],
-    "name:jpn_x_preferred":[
-        "\u5357\u30b3\u30bf\u30d0\u30c8\u5dde"
-    ],
-    "name:jpn_x_variant":[
-        "\u5357\u30b3\u30bf\u30d0\u30c8"
-    ],
-    "name:kan_x_preferred":[
-        "\u0ca6\u0c95\u0ccd\u0cb7\u0cbf\u0ca3 \u0c95\u0cca\u0c9f\u0cac\u0cbe\u0c9f\u0cca"
-    ],
-    "name:kat_x_preferred":[
-        "\u10e1\u10d0\u10db\u10ee\u10e0\u10d4\u10d7\u10d8 \u10d9\u10dd\u10e2\u10d0\u10d1\u10d0\u10e2\u10dd"
-    ],
     "name:kor_x_preferred":[
         "\ub0a8\ucf54\ud0c0\ubc14\ud1a0 \uc8fc"
-    ],
-    "name:kor_x_variant":[
-        "\ub0a8\ucf54\ud0c0\ubc14\ud1a0\uc8fc"
-    ],
-    "name:krj_x_preferred":[
-        "Cotabato Nabagatnan"
-    ],
-    "name:lat_x_preferred":[
-        "Cotabato Australis"
-    ],
-    "name:lav_x_preferred":[
-        "Dievidkotabato"
-    ],
-    "name:lit_x_preferred":[
-        "Piet\u0173 Kotabatas"
-    ],
-    "name:mar_x_preferred":[
-        "\u0926\u0915\u094d\u0937\u093f\u0923 \u0915\u094b\u091f\u0947\u092c\u0947\u091f\u094b"
-    ],
-    "name:min_x_preferred":[
-        "South Cotabato"
-    ],
-    "name:mkd_x_preferred":[
-        "\u0408\u0443\u0436\u0435\u043d \u041a\u043e\u0442\u0430\u0431\u0430\u0442\u043e"
-    ],
-    "name:msa_x_preferred":[
-        "Cotabato Selatan"
-    ],
-    "name:nan_x_preferred":[
-        "South Cotabato"
-    ],
-    "name:nld_x_preferred":[
-        "South Cotabato"
-    ],
-    "name:nob_x_preferred":[
-        "South Cotabato"
-    ],
-    "name:oci_x_preferred":[
-        "Cotabato sud"
-    ],
-    "name:pag_x_preferred":[
-        "South Cotabato"
-    ],
-    "name:pam_x_preferred":[
-        "South Cotabato"
-    ],
-    "name:pam_x_variant":[
-        "Mauling Cotabato"
-    ],
-    "name:pol_x_preferred":[
-        "South Cotabato"
-    ],
-    "name:por_x_preferred":[
-        "Cotabato do Sul"
-    ],
-    "name:rus_x_preferred":[
-        "\u042e\u0436\u043d\u044b\u0439 \u041a\u043e\u0442\u0430\u0431\u0430\u0442\u043e"
-    ],
-    "name:sin_x_preferred":[
-        "\u0daf\u0d9a\u0dd4\u0dab\u0dd4 \u0d9a\u0ddc\u0da7\u0db6\u0da7\u0ddd"
-    ],
-    "name:spa_x_preferred":[
-        "Cotabato del Sur"
-    ],
-    "name:sun_x_preferred":[
-        "South Cotabato"
-    ],
-    "name:swe_x_preferred":[
-        "S\u00f6dra Cotabato"
-    ],
-    "name:tam_x_preferred":[
-        "\u0ba4\u0bc6\u0bb1\u0bcd\u0b95\u0bc1 \u0b95\u0bbe\u0b9f\u0bcd\u0b9f\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f\u0bcb"
-    ],
-    "name:tel_x_preferred":[
-        "\u0c26\u0c15\u0c4d\u0c37\u0c3f\u0c23 \u0c15\u0c4b\u0c1f\u0c4b\u0c2c\u0c3e\u0c1f\u0c4b"
-    ],
-    "name:tet_x_preferred":[
-        "South Cotabato"
-    ],
-    "name:tgl_x_preferred":[
-        "Timog Cotabato"
     ],
     "name:tha_x_preferred":[
         "\u0e42\u0e04\u0e15\u0e32\u0e1a\u0e32\u0e42\u0e15\u0e43\u0e15\u0e49"
     ],
-    "name:tha_x_variant":[
-        "\u0e15\u0e35\u0e42\u0e21\u0e01\u0e42\u0e04\u0e15\u0e32\u0e1a\u0e32\u0e42\u0e15",
-        "\u0e08\u0e31\u0e07\u0e2b\u0e27\u0e31\u0e14\u0e15\u0e35\u0e42\u0e21\u0e01\u0e42\u0e04\u0e15\u0e32\u0e1a\u0e32\u0e42\u0e15"
-    ],
-    "name:tur_x_preferred":[
-        "G\u00fcney Cotabato"
-    ],
-    "name:ukr_x_preferred":[
-        "\u041f\u0456\u0432\u0434\u0435\u043d\u043d\u0438\u0439 \u041a\u043e\u0442\u0430\u0431\u0430\u0442\u043e"
-    ],
-    "name:urd_x_preferred":[
-        "\u062c\u0646\u0648\u0628\u06cc \u06a9\u0648\u062a\u0627\u0628\u0627\u062a\u0648"
-    ],
     "name:vie_x_preferred":[
         "General Santos"
-    ],
-    "name:vie_x_variant":[
-        "Nam Cotabato"
-    ],
-    "name:war_x_preferred":[
-        "South Cotabato"
     ],
     "name:zho_cn_x_preferred":[
         "\u4e09\u6295\u65af\u5c06\u519b\u5e02"
     ],
     "name:zho_tw_x_preferred":[
         "\u6851\u6258\u65af\u5c07\u8ecd\u57ce"
-    ],
-    "name:zho_x_preferred":[
-        "\u5357\u54e5\u6253\u5df4\u6258\u7701"
     ],
     "qs:a0":"Philippines",
     "qs:a0_lc":"PH",
@@ -267,11 +77,11 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":1685731,
+        "gn:id":1713022,
         "gp:id":2346723,
         "iso:code":"PH-SCO",
         "qs_pg:id":9230,
-        "wd:id":"Q13882",
+        "wd:id":"Q594275",
         "wk:page":"South Cotabato"
     },
     "wof:concordances:hasc:id":"",
@@ -304,7 +114,7 @@
         "mdh",
         "tsg"
     ],
-    "wof:lastmodified":1695884876,
+    "wof:lastmodified":1796118347,
     "wof:name":"General Santos",
     "wof:parent_id":85632509,
     "wof:placetype":"region",
